@@ -1,0 +1,13 @@
+{
+  "name": "daily-go-to-capsule",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix frontend run dev",
+    "start": "npm --prefix frontend run start",
+    "web": "npm --prefix frontend run web",
+    "android": "npm --prefix frontend run android",
+    "ios": "npm --prefix frontend run ios",
+    "typecheck": "npm --prefix frontend run typecheck"
+  }
+}
